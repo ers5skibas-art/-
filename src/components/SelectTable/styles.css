@@ -1,0 +1,32 @@
+.item-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.item-table th,
+.item-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+.item-table th {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.item-table tbody tr:hover {
+  background-color: rgba(30, 58, 138, 0.05);
+  cursor: pointer;
+}
+
+.item-table tbody tr.selected {
+  background-color: rgba(30, 58, 138, 0.12);
+  box-shadow: inset 3px 0 0 #1e3a8a;
+}

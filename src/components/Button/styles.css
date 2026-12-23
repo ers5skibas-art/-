@@ -1,0 +1,52 @@
+.base-button.primary {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.base-button.secondary {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.base-button.danger {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.base-button.success {
+  background-color: #059669;
+  color: #ffffff;
+}
+
+.base-button.warning {
+  background-color: #d97706;
+  color: #ffffff;
+}
+
+.base-button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+  transition:
+    transform 120ms ease-out,
+    filter 120ms ease-out;
+}
+
+.base-button:hover:not(:disabled) {
+  filter: brightness(0.93);
+  transform: translateY(-1px);
+}
+
+.base-button:active:not(:disabled) {
+  filter: brightness(0.88);
+  transform: translateY(1px);
+}
+
+.base-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

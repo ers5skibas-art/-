@@ -1,0 +1,51 @@
+.header-container {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+  margin: 15px 30px 0;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 24px;
+  gap: 12px;
+}
+
+.header-container h1 {
+  margin: 0;
+  padding: 0;
+  font-size: 26px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.header-container .user-panel {
+  margin: 14px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.header-container .user-login {
+  font-size: 14px;
+  color: #e2e8f0;
+  text-align: right;
+  line-height: 1.4;
+}
+
+.header-container .panel-buttons {
+  display: flex;
+  gap: 10px;
+}

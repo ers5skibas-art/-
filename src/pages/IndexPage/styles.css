@@ -1,0 +1,91 @@
+.main-table {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+.main-table .card {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table-filters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.table-inputs {
+  display: contents;
+}
+
+.table-inputs .name-search {
+  grid-column: 1 / -1;
+}
+
+.table-inputs .name-search input {
+  width: 240px;
+}
+
+.table-inputs .group-select {
+  width: 100%;
+}
+
+.table-inputs input,
+.table-inputs select {
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.table-filters .base-button {
+  grid-column: 1;
+  width: 100%;
+  height: 38px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.table-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.plate-link {
+  color: #1e3a8a;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.clickable-row:hover .plate-link {
+  color: #2563eb;
+}
+
+.help-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.help-item strong {
+  display: block;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.help-item p {
+  margin: 0;
+}
